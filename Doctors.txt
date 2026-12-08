@@ -1,0 +1,4 @@
+Doctor Name       Timing
+Mohan Chauhan     9:00
+Niha Sharma       12:00
+Riya Sharma       3:30
